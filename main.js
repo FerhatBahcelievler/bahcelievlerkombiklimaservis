@@ -77,13 +77,12 @@ document.addEventListener('DOMContentLoaded', function () {
     if (!reduceMotion) startAutoplay();
   }
 
-  /* ---------- Hizmet bölgeleri haritası (Bahçelievler / Sefaköy / Bağcılar) ---------- */
+  /* ---------- Hizmet bölgeleri haritası (Bahçelievler / Sefaköy) ---------- */
   var mapEl = document.getElementById('serviceMap');
   if (mapEl && window.L) {
     var locations = [
       { name: 'Bahçelievler', note: 'Merkez ofis', lat: 41.0027, lng: 28.8586 },
-      { name: 'Sefaköy', note: 'Hizmet bölgesi', lat: 40.9852, lng: 28.7965 },
-      { name: 'Bağcılar', note: 'Hizmet bölgesi', lat: 41.0390, lng: 28.8560 }
+      { name: 'Sefaköy', note: 'Hizmet bölgesi', lat: 40.9852, lng: 28.7965 }
     ];
 
     var map = L.map('serviceMap', { scrollWheelZoom: false });

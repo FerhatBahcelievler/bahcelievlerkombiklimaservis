@@ -29,7 +29,7 @@
    Reset
    ========================================================== */
 *, *::before, *::after{ box-sizing: border-box; }
-html{ scroll-behavior: smooth; scroll-padding-top: 96px; }
+html{ scroll-behavior: smooth; scroll-padding-top: 140px; }
 body{
   margin:0;
   font-family: var(--font-body);
@@ -460,3 +460,64 @@ a.contact__row:hover{ opacity:0.8; }
    ========================================================== */
 .reveal{ opacity:0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
 .reveal.is-visible{ opacity:1; transform:none; }
+
+
+/* ==========================================================
+   Menü satırı
+   ========================================================== */
+.navbar__menu{ border-top: 1px solid rgba(255,255,255,0.08); }
+.navbar__menu-inner{ display:flex; gap:28px; }
+.navbar__menu a{ padding: 11px 0; font-size:14.5px; font-weight:500; color: rgba(255,255,255,0.85); border-bottom: 2px solid transparent; }
+.navbar__menu a:hover{ color: var(--white); }
+.navbar__menu a[aria-current="page"]{ color: var(--white); border-bottom-color: var(--flame); }
+@media (max-width: 880px){ .navbar__menu{ display:none; } }
+
+/* ==========================================================
+   Hizmet sayfaları
+   ========================================================== */
+.page-hero{ position:relative; overflow:hidden; background: var(--ink-2); }
+.page-hero .hero__img{ transform:none; }
+.page-hero__content{ position:relative; z-index:2; padding-top:64px; padding-bottom:72px; }
+.page-hero .hero__title{ max-width: 720px; }
+.page-hero .hero__scrim{ background: linear-gradient(100deg, rgba(11,24,38,0.9) 0%, rgba(11,24,38,0.74) 50%, rgba(11,24,38,0.4) 100%); }
+.breadcrumb{ font-size:14px; color: rgba(255,255,255,0.8); margin-bottom:22px; }
+.breadcrumb a{ text-decoration: underline; text-underline-offset:3px; }
+
+.article{ padding: 64px 0 40px; }
+.article__inner > *{ max-width: 760px; }
+.article h2{ font-size: clamp(23px, 2.8vw, 30px); margin: 48px 0 16px; }
+.article h2:first-child{ margin-top:0; }
+.article h3{ font-size:19px; margin: 26px 0 8px; }
+.article p, .article li, .article td, .article th{ font-size:16.5px; line-height:1.7; color:#3A4A5D; }
+.article p{ margin-bottom:16px; }
+.article ul, .article ol{ margin: 0 0 18px; padding-left:22px; }
+.article ul{ list-style:disc; }
+.article li{ margin-bottom:8px; }
+.article li::marker{ color: var(--flame); font-weight:600; }
+.article p a, .article li a, .article td a, .text-link{ color: var(--flame-dark); font-weight:600; text-decoration:underline; text-underline-offset:3px; }
+.text-link{ display:inline-block; margin-top:20px; font-size:15px; }
+.article table{ width:100%; border-collapse:collapse; margin: 0 0 18px; }
+.article th, .article td{ text-align:left; vertical-align:top; padding:12px 14px 12px 0; border-bottom:1px solid var(--line); }
+.article th{ color: var(--ink); }
+.article .notice{ background: var(--white); border:1px solid var(--flame); border-radius: 12px; padding:20px 22px; margin: 28px 0; }
+.article .notice p{ margin:0; }
+.faq details{ border-bottom:1px solid var(--line); }
+.faq summary{ cursor:pointer; padding:16px 0; font-weight:600; font-size:16.5px; line-height:1.45; }
+
+.page-cards{ padding: 56px 0 24px; }
+.page-cards h2{ font-size: clamp(23px, 2.8vw, 30px); margin-bottom:24px; }
+.page-cards__grid{ display:grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap:18px; }
+.page-card{ display:flex; flex-direction:column; background: var(--white); border:1px solid var(--line); border-radius: var(--radius); padding:24px; transition: border-color .18s ease; }
+.page-card:hover{ border-color: var(--flame); }
+.page-card h3{ font-size:19px; margin-bottom:8px; }
+.page-card p{ font-size:15px; line-height:1.6; color:#4A5A6D; margin-bottom:16px; }
+.page-card span{ margin-top:auto; font-weight:600; font-size:15px; color: var(--flame-dark); }
+.article .areas{ columns: 3 180px; }
+.article .areas li{ break-inside: avoid; }
+
+/* Görsel oranı ve mobil slider okları */
+.service-row__media img{ height:auto; }
+@media (max-width: 640px){
+  .hero__arrow{ top:auto; bottom:12px; transform:none; }
+}
+.service-group-title{ margin-top: 40px; }
